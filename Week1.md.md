@@ -18,3 +18,8 @@ Hexdump 可顯示16進位制(VScode中下載)
 ```
 到
 ```
+
+資料
+```
+https://gcc.gnu.org/onlinedocs/gcc-11.2.0/gcc/Option-Summary.html#Option-Summary
+```
