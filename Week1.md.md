@@ -8,16 +8,15 @@
  gcc -c sum.c -o sum.o
  objdump -d sum.o
 
+06-gdb
+可以讓程式一步一步顯示
+
 ```
 ## 筆記
 ```
 Hexdump 可顯示16進位制(VScode中下載)
 ```
 
-## 進度
-```
-到
-```
 
 資料
 ```
