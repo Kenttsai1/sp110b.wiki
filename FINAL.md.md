@@ -13,6 +13,8 @@ Hello C!
 
 * 在 Mac 及 Linux 中有可能要在檔案名稱前加上 ./ 表示當前目錄，才能有效執行。
 
+gcc -S hello.c -o hello.s   # 會編譯成組合語言檔
+
 
 ```
 
