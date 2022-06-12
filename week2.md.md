@@ -28,6 +28,13 @@ CPU0有16個暫存器
 ## CPU0指令圖
 ![](https://github.com/Kenttsai1/sp110b/blob/master/pict/cpu01.png)
 
+
+
+## 狀態暫存器
+```
+CPU0 的狀態暫存器包含 N, Z, C, V 等狀態，以及 I, T 等中斷模式位元。
+```
+
 ### 參考來源
 
 
