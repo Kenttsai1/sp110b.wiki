@@ -44,6 +44,25 @@ void swap(double a[], int i, int j) {
 }
 ```
 
+## 範例 7.2快速排序法的Prolog程式
+```C
+quicksort([X|Xs],Ys) :-
+  partition(Xs,X,Left,Right),
+  quicksort(Left,Ls),
+  quicksort(Right,Rs),
+  append(Ls,[X|Rs],Ys).
+quicksort([],[]).
+
+partition([X|Xs],Y,[X|Ls],Rs) :-
+  X <= Y, partition(Xs,Y,Ls,Rs).
+partition([X|Xs],Y,Ls,[X|Rs]) :-
+  X > Y, partition(Xs,Y,Ls,Rs).
+partition([],Y,[],[]).
+
+append([],Ys,Ys).
+append([X|Xs],Ys,[X|Zs]) :- append(Xs,Ys,Zs).
+```
+
 ## 參考來源
 
 [系統程式 -- 第 7 章](https://www.slideshare.net/ccckmit/7-73472909)
