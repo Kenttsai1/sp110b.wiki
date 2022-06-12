@@ -5,6 +5,7 @@ GCC 編譯 C 程式使用 gcc 指令
 
 在命令列輸入 gcc 後面空一格接檔案名稱
 
+範例如下
 gcc hello.c
 
 a.out
