@@ -31,5 +31,5 @@ CPU0有16個暫存器
 ### 參考來源
 
 
-[1](http://ccckmit.wikidot.com/ocs:cpu0)
-![](https://www.slideshare.net/ccckmit/2-73472886)
+[CPU0處理器的架構](http://ccckmit.wikidot.com/ocs:cpu0)
+[老師PPT](https://www.slideshare.net/ccckmit/2-73472886)
