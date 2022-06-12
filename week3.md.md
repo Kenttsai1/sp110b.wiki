@@ -8,7 +8,7 @@
 
 * 對語法進行『解譯』或『編譯』的動作。
 
-
+![](https://github.com/stereomp3/sp110b/blob/master/note/picture/C%E5%9F%B7%E8%A1%8C%E8%A8%98%E6%86%B6%E9%AB%94%E5%88%86%E9%85%8D.png)
 ## 直譯器
 * 利用程式解讀該語法樹,並根據節點類型執行對應的動作
 
