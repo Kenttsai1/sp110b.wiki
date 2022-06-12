@@ -1,1 +1,25 @@
-Welcome to the sp110b wiki!
+## 指令
+```
+01-basic
+ gcc hello.c -o hello.o	將 hello.c 編譯成 hello.o
+ gcc main.s sum.s -o sum 會展生一個exe檔案
+
+03-toolchain
+ gcc -c sum.c -o sum.o
+ objdump -d sum.o
+
+06-gdb
+可以讓程式一步一步顯示
+
+```
+## 筆記
+```
+Hexdump 可顯示16進位制(VScode中下載)
+```
+
+
+資料
+```
+https://gcc.gnu.org/onlinedocs/gcc-11.2.0/gcc/Option-Summary.html#Option-Summary
+```
+
