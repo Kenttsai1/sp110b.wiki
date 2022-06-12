@@ -64,6 +64,9 @@ plt.axis('equal')
 plt.tight_layout()
 plt.show()
 ```
+
+## 成果展示
+
 ![1](https://github.com/Kenttsai1/sp110b/blob/master/pict/spmid2.png)
 ![1](https://github.com/Kenttsai1/sp110b/blob/master/pict/spmid1.png)
 
