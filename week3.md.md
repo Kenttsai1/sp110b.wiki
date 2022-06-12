@@ -16,3 +16,11 @@
 * 撰寫程式將語法樹轉換為組合語言(或目的碼)
 
 
+## 參考來源
+
+[系統程式 -- 第 7 章](https://www.slideshare.net/ccckmit/7-73472909)
+
+[系統程式 -- 第 8 章](https://www.slideshare.net/ccckmit/8-73472916)
+
+```
+
