@@ -30,6 +30,6 @@ CPU0有16個暫存器
 
 ### 參考來源
 
-![](http://ccckmit.wikidot.com/ocs:cpu0)
 
+[1](http://ccckmit.wikidot.com/ocs:cpu0)
 ![](https://www.slideshare.net/ccckmit/2-73472886)
