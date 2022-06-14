@@ -26,3 +26,6 @@
 
 ## 來源
 ## [WIKI](https://zh.wikipedia.org/zh-tw/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F)
+```
+http://www.chwa.com.tw/TResource/VS/book1/ch3/3-1.htm
+```
