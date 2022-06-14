@@ -53,5 +53,6 @@ $sqlite3 testDB . db . dump > testDB . sql
 
 $sqlite3 testDB . db < testDB . sql
 ```
-
+## 來源
+[SQLite創建數據庫](https://www.runoob.com/sqlite/sqlite-create-database.html)
 
