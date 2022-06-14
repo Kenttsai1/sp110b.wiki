@@ -1,5 +1,4 @@
 
-### Source
-```
-https://github.com/ccc-c/c6/wiki
-```
+### 來源
+
+(C6)[https://github.com/ccc-c/c6/wiki]
