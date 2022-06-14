@@ -1,1 +1,1 @@
-Welcome to the sp110b wiki!
+[第一周](https://github.com/Kenttsai1/sp110b/wiki/week1.md)
