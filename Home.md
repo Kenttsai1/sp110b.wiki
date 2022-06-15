@@ -5,7 +5,7 @@
 * [第五周](https://github.com/Kenttsai1/sp110b/wiki/week5.md)
 * [第六周](https://github.com/Kenttsai1/sp110b/wiki/week6.md)
 * [第七周](https://github.com/Kenttsai1/sp110b/wiki/week7.md)
-* [第八周](https://github.com/Kenttsai1/sp110b/wiki/week8.md)
+* [第八周(休)](https://github.com/Kenttsai1/sp110b/wiki/week8.md)
 * [第九周](https://github.com/Kenttsai1/sp110b/wiki/week9.md)
 * [第十周](https://github.com/Kenttsai1/sp110b/wiki/week10.md)
 * [第十一周](https://github.com/Kenttsai1/sp110b/wiki/week11.md)
