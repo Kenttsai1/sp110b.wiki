@@ -7,6 +7,14 @@
 
 ![image](https://user-images.githubusercontent.com/74762279/173887402-03786278-27ef-40d7-8aee-36775e65f9cd.png)
 
+## 總結
+```
+
+因為多線程的程式會有競爭情況，為了避免該情況而引入了鎖定機制，
+但是鎖定機制用得不好就會造成死結。
+
+```
+
 # 程式範例
 ```c
 #include <stdio.h>
