@@ -21,7 +21,7 @@ int main()
 }
 ```
 ### enum
-```
+```c
 enum { 
   Num = 128, Fun, Sys, Glo, Loc, Id,
   Char, Else, Enum, If, Int, Return, Sizeof, While, Do,
@@ -30,7 +30,7 @@ enum {
 ```
 
 ### compile
-```
+```c
 int compile(int fd) {
   int i, *t;
 
