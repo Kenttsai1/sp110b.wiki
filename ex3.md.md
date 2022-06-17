@@ -32,3 +32,6 @@ int main() {
 }
 
 ```
+
+## 執行結果
+![](https://github.com/Kenttsai1/sp110b/blob/master/pict/jitex3.png)
